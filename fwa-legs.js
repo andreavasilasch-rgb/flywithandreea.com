@@ -171,14 +171,8 @@
    * one carrying photographs, then whichever came first. Nothing is thrown away
    * silently in a way that could lose the only priced copy.
    */
-  /* The list starts tomorrow. Today has gone.
-   *
-   * A leg used to stay up for the whole of its departure day, on the
-   * reasoning that a 07:00 repositioning can still be sold at 06:00. In
-   * practice it cannot: the enquiry has to be read, the operator has to
-   * confirm the leg is still free, and the passenger has to reach the
-   * terminal. A flight leaving in a few hours is an enquiry that ends in an
-   * apology, so same day flights are not offered at all.
+  /* The list runs from today. A flight stays up for the whole of its departure
+ * day and goes at midnight, so same day flights are offered.
    *
    * The page works this out from today, every time it loads, so a file
    * uploaded on Monday is still honest on Friday without being uploaded
@@ -190,7 +184,7 @@
   }
   function flown(legs){
     var t = todayKey();
-    return legs.filter(function (l) { return (l.sk || 0) > t; });
+    return legs.filter(function (l) { return (l.sk || 0) >= t; });
   }
 
   /* days to departure is worked out here rather than carried in the file,

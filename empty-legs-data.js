@@ -25,7 +25,7 @@ window.FWA_LEGS=[{"from":"London","to":"Brussels","fromIata":"FAB","toIata":"BRU
     var left = 0;
     for (var i = 0; i < cards.length; i++) {
       var sk = parseInt(cards[i].getAttribute('data-sk'), 10) || 0;
-      if (sk > t) { left++; } else { cards[i].style.display = 'none'; }
+      if (sk >= t) { left++; } else { cards[i].style.display = 'none'; }
     }
     var row = sec.querySelector('.el-row');
     var empty = sec.querySelector('.el-empty');
