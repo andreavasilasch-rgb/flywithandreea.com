@@ -81,12 +81,8 @@
     var asked = false;
     function load(){
       if (asked) return; asked = true;
-      if (!/^https:\/\/feeds\.behold\.so\/[A-Za-z0-9_-]+\/?$/.test(FEED) || !window.fetch) return;
-      try { var c = JSON.parse(localStorage.getItem(KEY) || 'null'); if (c && Date.now() - c.t < KEEP) { show(c.d); return; } } catch (e) {}
-      fetch(FEED).then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(d){
-        if (d && d.posts && d.posts.length) { try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), d: { posts: d.posts.slice(0, 12) } })); } catch (e) {} }
-        show(d);
-      }).catch(function(){});
+      if (!window.fetch) return;
+      fetch('/instagram/posts.json', { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(show).catch(function(){});
     }
     if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function(en){ for (var i = 0; i < en.length; i++) if (en[i].isIntersecting) { io.disconnect(); load(); break; } }, { rootMargin: '600px 0px' }); io.observe(sec); }
     else load();
