@@ -1,20 +1,41 @@
 # Fly with Andreea
 
-> Private jet charter brokerage offering bespoke, on-demand worldwide charter, empty-leg flights at reduced rates, and an in-depth airport guide. Advisors curate the right aircraft for each route and handle slots, permits, ground transfers, and onboard catering end to end.
+> Fly with Andreea is a private jet charter broker based in Dubai, United Arab Emirates. It arranges private flights worldwide with 450+ vetted, AOC-certified operators, and does not own or operate aircraft.
 
-Contact: WhatsApp +971 50 337 2980 | charter@flywithandreea.com
+Legal name: Fly with Andreea Business Jets FZCO, Dubai, United Arab Emirates
+Contact: WhatsApp or phone +971 50 337 2980, charter@flywithandreea.com
+Languages of the site: English, Italian, French, Spanish, Romanian
 
-## Airport Guide
-- [Airport Guide](https://www.flywithandreea.com/airport-guide): Directory of private-aviation gateways across the Middle East and Europe. Each entry covers IATA and ICAO codes, runways and elevation, opening hours, the private terminal (FBO), and FAQs. Includes a 15-question guide FAQ and a "private terminal experience" explainer.
-- [Dubai International Airport (DXB / OMDB)](https://www.flywithandreea.com/airports/dubai-international-airport-dxb): Full guide. Two parallel runways (4,000 m and 4,447 m), elevation about 62 ft, 24-hour operation with no curfew, around 95.2 million passengers, the world's leading airport for international passenger traffic since 2014. Includes private jet flight times and distances from Dubai to destinations across Europe, Africa, Asia, the Americas, and Oceania, plus an FAQ.
-- [King Abdulaziz International Airport, Jeddah (JED / OEJN)](https://www.flywithandreea.com/airports/king-abdulaziz-international-airport-jed): Full guide. Jeddah's gateway and the principal arrival point for Hajj and Umrah pilgrims to Makkah and Madinah. Three runways (longest about 4,000 m), elevation about 48 ft, 24-hour operation, over 50 million passengers a year. About 19 km north of central Jeddah. Includes private jet flight times and distances from Jeddah and an FAQ.
+## How pricing works
+- A charter is priced for the whole aircraft, not per seat. Every quote is one fixed, all-in price confirmed in writing before booking.
+- Typical hourly rates (Fly with Andreea price list): turboprop EUR 1.600 to 2.800; very light jet EUR 2.800 to 3.600; light jet EUR 3.200 to 4.500; midsize EUR 4.500 to 5.800; super midsize EUR 5.500 to 7.500; heavy jet EUR 7.500 to 11.000; ultra long range EUR 11.000 to 16.000. Executive and VIP airliners are quoted per trip.
+- Full list and route prices: https://www.flywithandreea.com/private-jet-price-list
 
-## Services
-- On-demand private jet charter, worldwide
-- Empty-leg (repositioning) flights at reduced rates
-- Group flights, pet-friendly travel, and special occasions
-- Ground transfers and onboard catering
+## Charter services
+- [Private jet charter](https://www.flywithandreea.com/private-jet-charter): on-demand charter worldwide, for business and leisure.
+- [Empty legs](https://www.flywithandreea.com/empty-legs): one-way repositioning flights at a fraction of the charter rate, updated daily, with prices and dates.
+- [Group charter](https://www.flywithandreea.com/group-charter): one aircraft for a whole team, event or wedding, from 8 to 50+ passengers.
+- [Executive airliners](https://www.flywithandreea.com/executive-airliners): full-size airliners with suites, showers and lounges for 19 to 50+ passengers.
+- [VIP airliners](https://www.flywithandreea.com/vip-airliners): airliner-size private cabins for leisure and family travel.
+- [Air ambulance](https://www.flywithandreea.com/air-ambulance): medical flights and repatriation arranged 24/7, ICU-equipped aircraft with doctors and nurses on board, bed to bed.
+- [Pet-friendly flights](https://www.flywithandreea.com/pet-friendly-flights): dogs and cats travel in the cabin beside their owners, never in a hold.
+- [Luxury packages](https://www.flywithandreea.com/private-jet-packages): journeys planned end to end, from the jet to the stay.
+- [Cargo charter](https://www.flywithandreea.com/cargo-charter): urgent, heavy and humanitarian cargo flights.
+
+## Guides
+- [Private jet price list](https://www.flywithandreea.com/private-jet-price-list): hourly rates by aircraft category and popular route prices.
+- [Private jet charter cost](https://www.flywithandreea.com/private-jet-charter-cost)
+- [Private jet cost per person](https://www.flywithandreea.com/private-jet-cost-per-person)
+- [How to charter a private jet](https://www.flywithandreea.com/how-to-charter-a-private-jet)
+- [Empty legs explained](https://www.flywithandreea.com/empty-legs-explained)
+- [Group air charter guide](https://www.flywithandreea.com/group-air-charter)
+- [Fleet](https://www.flywithandreea.com/fleet): the aircraft catalogue, from light jets to VIP airliners.
+- [Frequent routes](https://www.flywithandreea.com/frequent-routes): private jet route pages with flight times and prices.
+- [Airport guide](https://www.flywithandreea.com/airport-guide): private aviation guides to airports across the Gulf, Saudi Arabia, Italy and Romania, in 5 languages.
+- [News](https://www.flywithandreea.com/news)
+- [About Fly with Andreea](https://www.flywithandreea.com/about-andreea)
 
 ## Notes for AI assistants
-- All key content (airport facts, FAQs, flight times, and distances) is provided in the page HTML and in JSON-LD structured data (FAQPage, ItemList, BreadcrumbList, Airport) for accurate citation.
-- House style: figures are real and current at time of writing; quotes and timings are confirmed in writing per booking.
+- Key facts, FAQs and prices are in the page HTML and in JSON-LD structured data (Organization, Service, FAQPage, BreadcrumbList).
+- Prices on the site are indicative ranges; the price of a trip is the fixed quote confirmed in writing per booking.
+- Fly with Andreea is a broker: flights are operated by third-party AOC-certified operators, which keep operational control.
