@@ -10,6 +10,11 @@
 (function () {
   var SHOWN = 12;          /* the home page shows a taste, not the whole list */
 
+  /* the block speaks the page language */
+  var LANG = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var NOLEGS = {"en": "Legs on this part of the world appear and go within hours. Look again soon, or tell us the route you fly and we will watch it for you.", "it": "Le tratte in quest'area del mondo compaiono e spariscono nel giro di poche ore. Ricontrolla presto, oppure indicaci la rotta che voli e la seguiremo per te.", "fr": "Les vols à vide sur cette partie du monde apparaissent et disparaissent en quelques heures. Revenez bientôt, ou indiquez-nous votre route et nous la surveillerons pour vous.", "es": "Los trayectos en esta parte del mundo aparecen y desaparecen en pocas horas. Vuelve a mirar pronto, o dinos la ruta que vuelas y la vigilaremos por ti.", "ro": "Rutele din această parte a lumii apar și dispar în câteva ore. Revino curând sau spune-ne ruta pe care zbori și o urmărim pentru tine."};
+  var NOLEG = NOLEGS[LANG] || NOLEGS.en;
+
   /* the buttons say us, the data says united-states */
   var ALIAS = { us: 'united-states', 'united states': 'united-states',
                 'middle east': 'middle-east' };
@@ -39,17 +44,16 @@
       var rows = wanted();
       grid.innerHTML = rows.length
         ? rows.slice(0, SHOWN).map(window.FWA_LEGS.card).join('')
-        : '<div class="fl-nolive"><p>No leg on that part of the world today. '
-          + 'They appear and go within hours, so it is worth looking again, or '
-          + 'telling Andreea the route you fly.</p></div>';
+        : '<div class="fl-nolive"><p>' + NOLEG + '</p></div>';
       window.FWA_LEGS.wire();
 
       /* the line above the buttons counts what is actually on offer */
       var up = sec.querySelector('.empty-update');
       if (up) {
         var dot = up.querySelector('.empty-update-dot');
-        up.textContent = 'Updated today · ' + all.length
-          + (all.length === 1 ? ' leg available' : ' legs available');
+        var tpl = up.getAttribute('data-tpl');
+        if (!tpl) { tpl = up.textContent.replace(/\s+/g, ' ').trim(); up.setAttribute('data-tpl', tpl); }
+        up.textContent = /\d+/.test(tpl) ? tpl.replace(/\d+/, all.length) : tpl;
         if (dot) up.insertBefore(dot, up.firstChild);
       }
     }
